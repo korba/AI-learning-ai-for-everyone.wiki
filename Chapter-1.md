@@ -97,7 +97,24 @@ AI is the new electricity, and it is transforming every industry, but it's also 
 
 ## Examples where AI is or is not applicable
 
+### Self driving car vs intention
 
+![image](https://github.com/user-attachments/assets/3566600d-aaee-4ed5-bfb4-0fd9c96c5455)
+
+It's difficult to collect enough data from enough thousands or tens of thousands of different people gesturing at you, and all of these different ways to capture the richness of human gestures. Even for people.
+
+
+### x-ray diagnosis
+
+![image](https://github.com/user-attachments/assets/b2fa701f-38e0-4490-aa21-33a311db5812)
+
+
+To summarize, here are some of the strengths and weaknesses of machine learning. Machine learning tends to work well when you're trying to learn a simple concept, such as something that you could do with less than a second of mental thought, and when there's lots of data available. Machine learning tends to work poorly when you're trying to learn a complex concept from small amounts of data. A second underappreciated weakness of AI is that it tends to do poorly when it's asked to perform on new types of data that's different than the data it has seen in your data set.
+
+![image](https://github.com/user-attachments/assets/c56af61f-85df-4491-a071-c42ab75f9849)
+
+
+Say you built a supervised learning system that uses A to B to learn to diagnose pneumonia from images like these. These are well pretty high-quality chest X-ray images. But now, let's say you take this AI system and apply it at a different hospital or different medical center, where maybe the X-ray technician somehow strangely had the patients always lie at an angle or sometimes there are these defects. Not sure if you can see the lost structures in the image. These little other objects lying on top of the patients. If the AI system has learned from data like that on your left, maybe taken from a high-quality medical center, and you take this AI system and apply it to a different medical center that generates images like those on the right, then it's performance will be quite poor as well. A good AI team would be able to ameliorate, or to reduce some of these problems, but doing this is not that easy. This is one of the things that AI is actually much weaker than humans. If a human has learned from images on the left, they're much more likely to be able to adapt to images like those on the right as they figure out that the patient is just lying on an angle. But then AI system can be much less robust than human doctors in generalizing or figuring out what to do with new types of data like this.
 
 
 
