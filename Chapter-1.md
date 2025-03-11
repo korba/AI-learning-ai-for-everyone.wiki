@@ -87,6 +87,19 @@ Step one is to execute pilot projects to gain momentum. So, just to a few small 
 
 Before each project we need technical diligence to make sure that it is feasible. This means locally data, locally input and output, A and B, and just thinking through if this is something AI can really do. What I've seen unfortunately, is that, some CEOs can have overinflate the exploitation of AI, and can ask engineers to do things that today's AI just cannot do. One of the challenges is that, the media as well as the academic literature, tends to only report on positive results or success stories using AI. We see a string of success stories and no failure stories.
 
+One imperfect rule of thumb you can use to decide what supervised learning may or may not be able to do, is that, pretty much anything you could do with a second of thought, we can probably now or soon automate using supervised learning using this input-output mapping.
+
+![image](https://github.com/user-attachments/assets/2b74c7d9-b1f5-4b69-ba06-5a3ebbc918a1)
+
+![image](https://github.com/user-attachments/assets/bbd42e04-dded-4c46-b5c2-ca8cc74c4e16)
+
+AI is the new electricity, and it is transforming every industry, but it's also not magic, and you can't do everything under the sun.
+
+## Examples where AI is or is not applicable
+
+
+
+
 
 
 
