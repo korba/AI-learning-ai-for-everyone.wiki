@@ -83,6 +83,12 @@ five-step AI transformation
 Step one is to execute pilot projects to gain momentum. So, just to a few small projects to get a better sense of what AI can or cannot do and get a better sense of what doing an AI project feels like. This you could do in house, or you can also do with an outsource team. But eventually, you then need to do step two which is the building in house AI team and provide broad AI training, not just to the engineers but also to the managers, division leaders and executives and how they think about AI. After doing this or as you're doing this, you have a better sense of what AI is and then is important for many companies to develop an AI strategy. Finally, to align internal and external communications so that all your stakeholders from employees, customers and investors are aligned with how your company is navigating the rise of AI.
 
 
+## What ML can or cannot do
+
+Before each project we need technical diligence to make sure that it is feasible. This means locally data, locally input and output, A and B, and just thinking through if this is something AI can really do. What I've seen unfortunately, is that, some CEOs can have overinflate the exploitation of AI, and can ask engineers to do things that today's AI just cannot do. One of the challenges is that, the media as well as the academic literature, tends to only report on positive results or success stories using AI. We see a string of success stories and no failure stories.
+
+
+
 
 
 
