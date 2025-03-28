@@ -96,6 +96,15 @@ So, when specifying your acceptance criteria think of whether your acceptance cr
 
 Here are some of the reasons it may not be possible for a piece of AI software to be a 100% accurate. First, machine learning technology today despite being very powerful still has limitations and they just can't do everything. So, you may be working on a problem that it's just very difficult even for today's machine learning technology. Second, insufficient data. If you don't have enough data specifically, if you don't have enough training data for the AI software to learn from it may be very difficult to get a very high level of accuracy. Third, data is messy and sometimes data can be mislabeled. For example, this green coffee mug here looks perfectly okay to me, so, the label of it being a defect looks like an incorrect label and that would hurt the performance of your AI software. Data can also be ambiguous. For example, it looks like this coffee mug has a small scratch over there and it's a pretty small scratch, so, maybe we will think of this though okay. But maybe this should actually have been a defect or maybe even different experts won't agree if this particular coffee mug is okay and should pass the inspection step.
 
+# Tools
+
+![image](https://github.com/user-attachments/assets/2503ec7b-7439-4830-9aff-bfe0de73fe3e)
+
+![image](https://github.com/user-attachments/assets/a968afbd-3999-40a3-ac96-bee5dd6f5bee)
+
+
+
+
 
 
 
