@@ -29,5 +29,26 @@ So, a common problem in manufacturing is to optimize the yield of this manufactu
 To summarize, the key steps of a data science project are to collect the data, to analyze the data, and then to suggest hypotheses and actions.
 
 
+# Every job function needs to learn ho to use data
+
+![image](https://github.com/user-attachments/assets/57c38d70-e181-4191-b89c-ddd150e41815)
+
+## Automated vision inspection
+
+![image](https://github.com/user-attachments/assets/b6973b76-74ba-4570-9a9b-d731ce758050)
+
+In fact today, in many factories there can be hundreds or thousands of people using the human eye to check over objects, maybe coffee mugs, maybe other things to see if they're scratches or dents and that's called inspection. So, machine learning can take this input, a dataset like this, and learn to automatically figure out if a coffee mug is defective or not. By automatically finding scratches or dents, it can reduce labor costs and also improve quality in your factory. This type of automated visual inspection is one of the technologies that I think will have a big impact on manufacturing.
+
+![image](https://github.com/user-attachments/assets/5613d08e-1616-4fd5-81db-25d1b05e7923)
+
+![image](https://github.com/user-attachments/assets/0227f034-a09d-4933-aae0-51b3d1ffa53f)
+
+![image](https://github.com/user-attachments/assets/f50602d2-2010-4d09-aac4-fff8f30cd2df)
+
+# How to choose an AI project 
+
+
+
+
 
 
