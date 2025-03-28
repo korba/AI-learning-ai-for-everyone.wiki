@@ -8,7 +8,7 @@ Throughout these steps, there is often a lot of iteration, meaning fine-tuning o
 **FIRST STEP: Collect data**
 
 
-# Flow in learning about the data science projects
+# Flow in data science projects
 
 As our running example, let's say you want to optimize a sales funnel. Say you run an e-commerce or an online shopping website that sells coffee mugs and so for a user to buy a coffee mug from you, there's a sequence of steps they'll usually follow. First, they'll visit your website and take a look at the different coffee mugs on offer, then eventually, they have to get to a product page, and then they'll have to put it into their shopping cart, and go to the shopping cart page, and then they'll finally have to check out. So, if you want to optimize the sales funnel to make sure that as many people as possible get through all of these steps, how can you use data science to help with this problem? 
 
