@@ -1,1 +1,1 @@
-Welcome to the AI-learning-ai-for-everyone wiki!
+All chapters are based on https://www.deeplearning.ai/ lecture and slides.
