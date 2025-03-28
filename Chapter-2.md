@@ -57,4 +57,30 @@ What I would recommend is if you look at your business, think about the tasks th
 
 ![image](https://github.com/user-attachments/assets/3fb1a25a-14e7-4a4b-afc1-1b39eaca48de)
 
+## how to select a project?
+
+Maybe you have a lot of ideas for possible AI projects to work on. But before committing to one, how do you make sure that this really is a worthwhile project? If it's a quick project that might take you just a few days maybe just jump in right away and see if it works or not, but some AI projects may take many months to execute. In this video, I want to step you through the process that I use to double-check if a project is worth that many months of effort.
+
+Before committing to a big AI project, I will usually conduct due diligence on it. Due diligence has a specific meaning in the legal world. But informally, it just means that you want to spend some time to make sure what you hope is true really is true. You've already seen how the best AI projects are ones that are feasible. So, it's something that AI can do, as well as valuable. We really want to choose projects to that the intersection of these two sets. 
+
+### Technical deligence
+
+Technical diligence is the process of making sure that the AI system you hope to build really is doable, really is feasible. So, you might talk to AI experts about whether or not the AI system can actually meet the desired level of performance. For example, if you are hoping to build a speech system that is 95 percent accurate, consulting of AI experts or perhaps reading some of the trade literature can give you a sense of whether this is doable or not. Or if you want a system to inspect coffee mugs in a factory and you need your system to be 99 percent accurate. Again, is this actually doable with today's technology? A second important question for technical diligence is how much data is needed to get to this desired level of performance, and do you have a way to get that much data. Third; would be engineering timeline to try to figure out how long it will take and how many people it will take to build a system that you would like to have built. In addition to technical diligence, I will often also conduct business diligence to make sure that the project you envision really is valuable for the business.
+
+
+### Business deligence
+
+ So, a lot of AI projects will drive value through lowering costs. For example, by automating a few tasks or by squeezing more efficiency onto the system. A lot of AI systems can also increase revenue. For example, driving more people to check out in your shopping cart or you may be building an AI system to help you launch a new product or a new line of business. So, business diligence is the process of thinking through carefully for the AI system that you're building such as a speech recognition system that's 95 percent accurate or a visual inspection system that's 99.9 percent accurate, would allow you to achieve your business goals. Whether your business goal is to improve your current business or to even create brand new businesses in your company. When conducting business diligence, I'll often end up building spreadsheet financial models to estimate the value quantitatively such as estimate how many dollars are actually saved or what do we think is a reasonable assumption in terms of entries revenue, and to model out the economics associated with a project before committing to many months of effort on a project
+
+![image](https://github.com/user-attachments/assets/a42c7212-c118-47e2-a7bf-929ed38f68ad)
+
+## Build or buy
+
+![image](https://github.com/user-attachments/assets/3e2df031-a78b-4800-97bc-675620ee7a7e)
+
+"Don't sprint in front of a train," and what that means is, if this is a train running on a railway tracks and that's the small chimney with the puff of smoke. What you don't want to do is to be the person or the engineer trying to sprint faster and faster ahead of the train. The train is the industry standard solution, and so, if there's a company, maybe a startup, maybe a big company or maybe an open-source effort that is building an industry-standard solution, then you may want to avoid trying to run faster and faster to keep ahead of the train. Because even though you could sprint faster in the short term, eventually, the train will catch up and crash someone trying to sprint in front of a train. So, when there's a massive force of an industry-standard solution that is been built, you might be better off just embracing an industry-standard or embracing someone else's platform rather than trying to do everything in-house. 
+
+
+
+
 
