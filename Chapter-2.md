@@ -47,8 +47,14 @@ In fact today, in many factories there can be hundreds or thousands of people us
 
 # How to choose an AI project 
 
+![image](https://github.com/user-attachments/assets/ab094c4a-901f-463e-af42-e8628ad3e1b7)
 
+When brainstorming projects that AI can do and are valid for your business, I will often bring together a team comprising both people, knowledgeable of AI, as well as experts in your business area to brainstorm together, so that together they can try to identify projects at the intersection of both of these two sets. Sometimes we also call these cross-functional teams, and that just means a team that includes both AI experts as well as domain experts, meaning experts in your area of business. 
 
+What I would recommend is if you look at your business, think about the tasks that people do to see if you can identify just one of them or just a couple of them that may be automatable using machine learning.
 
+![image](https://github.com/user-attachments/assets/94b56e75-896c-4dbe-ae1a-52d1cac3145d)
+
+![image](https://github.com/user-attachments/assets/3fb1a25a-14e7-4a4b-afc1-1b39eaca48de)
 
 
