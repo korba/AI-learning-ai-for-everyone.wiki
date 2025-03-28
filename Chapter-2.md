@@ -80,6 +80,29 @@ Technical diligence is the process of making sure that the AI system you hope to
 
 "Don't sprint in front of a train," and what that means is, if this is a train running on a railway tracks and that's the small chimney with the puff of smoke. What you don't want to do is to be the person or the engineer trying to sprint faster and faster ahead of the train. The train is the industry standard solution, and so, if there's a company, maybe a startup, maybe a big company or maybe an open-source effort that is building an industry-standard solution, then you may want to avoid trying to run faster and faster to keep ahead of the train. Because even though you could sprint faster in the short term, eventually, the train will catch up and crash someone trying to sprint in front of a train. So, when there's a massive force of an industry-standard solution that is been built, you might be better off just embracing an industry-standard or embracing someone else's platform rather than trying to do everything in-house. 
 
+# Working with AI Team
+
+First, it really helps your AI team if you can specify an acceptance criterion for the project. 
+
+![image](https://github.com/user-attachments/assets/622d1873-3fbb-4276-af5e-adb3c8cd3e0b)
+
+So, as part of your specification for the acceptance criteria you should make sure that the AI team has a dataset on which to measure the performance so that they can know if they've achieved 95% accuracy. The formal term for this dataset is called a test set. The test set may not need to be too big, maybe a 1,000 pictures will be just fine for this example. 
+
+So, when specifying your acceptance criteria think of whether your acceptance criteria needs to be specified in a statistical way where you specify on average hour does or what percent of time it has to get the right answer.
+
+![image](https://github.com/user-attachments/assets/f0036b6e-bcb2-41f4-b7ce-46f1b8bfa12d)
+
+![image](https://github.com/user-attachments/assets/e2cc47c0-c234-4b40-955d-fac928714b1c)
+
+Here are some of the reasons it may not be possible for a piece of AI software to be a 100% accurate. First, machine learning technology today despite being very powerful still has limitations and they just can't do everything. So, you may be working on a problem that it's just very difficult even for today's machine learning technology. Second, insufficient data. If you don't have enough data specifically, if you don't have enough training data for the AI software to learn from it may be very difficult to get a very high level of accuracy. Third, data is messy and sometimes data can be mislabeled. For example, this green coffee mug here looks perfectly okay to me, so, the label of it being a defect looks like an incorrect label and that would hurt the performance of your AI software. Data can also be ambiguous. For example, it looks like this coffee mug has a small scratch over there and it's a pretty small scratch, so, maybe we will think of this though okay. But maybe this should actually have been a defect or maybe even different experts won't agree if this particular coffee mug is okay and should pass the inspection step.
+
+
+
+
+
+
+
+
 
 
 
