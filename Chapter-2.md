@@ -102,8 +102,9 @@ Here are some of the reasons it may not be possible for a piece of AI software t
 
 ![image](https://github.com/user-attachments/assets/a968afbd-3999-40a3-ac96-bee5dd6f5bee)
 
+# slides
 
-
+[W2.pdf](https://github.com/user-attachments/files/19506417/W2.pdf)
 
 
 
