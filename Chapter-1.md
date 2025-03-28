@@ -116,6 +116,10 @@ To summarize, here are some of the strengths and weaknesses of machine learning.
 
 Say you built a supervised learning system that uses A to B to learn to diagnose pneumonia from images like these. These are well pretty high-quality chest X-ray images. But now, let's say you take this AI system and apply it at a different hospital or different medical center, where maybe the X-ray technician somehow strangely had the patients always lie at an angle or sometimes there are these defects. Not sure if you can see the lost structures in the image. These little other objects lying on top of the patients. If the AI system has learned from data like that on your left, maybe taken from a high-quality medical center, and you take this AI system and apply it to a different medical center that generates images like those on the right, then it's performance will be quite poor as well. A good AI team would be able to ameliorate, or to reduce some of these problems, but doing this is not that easy. This is one of the things that AI is actually much weaker than humans. If a human has learned from images on the left, they're much more likely to be able to adapt to images like those on the right as they figure out that the patient is just lying on an angle. But then AI system can be much less robust than human doctors in generalizing or figuring out what to do with new types of data like this.
 
+# slides
+
+
+[W1.pdf](https://github.com/user-attachments/files/19506407/W1.pdf)
 
 
 
